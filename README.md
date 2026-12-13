@@ -33,7 +33,8 @@ flowchart LR
 ```
 
 a sample screenshot from the output:
-<img width="1806" height="807" alt="image" src="https://github.com/user-attachments/assets/fa8aa627-85da-4ea8-bf5c-8508d53522ca" />
+<img width="1832" height="800" alt="image" src="https://github.com/user-attachments/assets/87d86b25-2ec0-4eac-bf96-8a0440e4d562" />
+<img width="1827" height="816" alt="image" src="https://github.com/user-attachments/assets/cacb3283-a52f-4cb8-a4f9-dd5a1d0ae6e3" />
 
 ### 💡 Key Architectural Highlights
 
@@ -78,7 +79,8 @@ flowchart LR
 ```
 
 Çıktıdan örnek bir ekran görüntüsü:
-<img width="1806" height="807" alt="image" src="https://github.com/user-attachments/assets/68b80514-0ce2-4395-a4de-0894e5819be7" />
+<img width="1832" height="800" alt="image" src="https://github.com/user-attachments/assets/87d86b25-2ec0-4eac-bf96-8a0440e4d562" />
+<img width="1827" height="816" alt="image" src="https://github.com/user-attachments/assets/cacb3283-a52f-4cb8-a4f9-dd5a1d0ae6e3" />
 
 ### 💡 Öne Çıkan Mimari Özellikler
 

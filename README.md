@@ -200,4 +200,3 @@ flowchart TB
 - **LinkedIn:** [linkedin.com/in/murat-puralıgil-720aa132](https://www.linkedin.com/in/murat-pural%C4%B1gil-720aa132)
 - **GitHub:** [github.com/muratpuraligil](https://github.com/muratpuraligil)
 
-> **Intellectual Property Notice:** © 2026 Murat Puralıgil. All Rights Reserved. This repository contains architectural documentation and anonymized sample outputs for portfolio and technical interview review only. Underlying workflow definitions, prompts, and parser code are proprietary and available for live walkthrough upon request.

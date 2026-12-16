@@ -72,7 +72,7 @@ flowchart TB
 ---
 
 ## 📸 Sample Outputs
-
+<img width="1552" height="867" alt="image" src="https://github.com/user-attachments/assets/4fb185cc-f465-497d-8fd1-f3901ada613c" />
 <img width="1832" height="800" alt="Dify Studio workflow preview showing LLM Iterator pipeline and generated negative BDD test case card TC-TEST-123-15 with AC, BR, and NFR references" src="https://github.com/user-attachments/assets/87d86b25-2ec0-4eac-bf96-8a0440e4d562" />
 
 *Figure 1: Dify Studio workflow preview (Task Key Indexer, AI/LLM Automatic Language Detector, AI/LLM Test Case Generator with fallback branch) alongside a generated negative BDD scenario card mapped to `AC-09`, `BR-10`, and `NFR-03`.*

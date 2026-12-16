@@ -200,4 +200,3 @@ flowchart TB
 - **LinkedIn:** [linkedin.com/in/murat-puralıgil-720aa132](https://www.linkedin.com/in/murat-pural%C4%B1gil-720aa132)
 - **GitHub:** [github.com/muratpuraligil](https://github.com/muratpuraligil)
 
-> **Fikri Mülkiyet Bildirimi:** © 2026 Murat Puralıgil. Tüm Hakları Saklıdır. Bu depo yalnızca portföy ve teknik mülakat incelemesi amacıyla mimari dokümantasyon ve anonimleştirilmiş örnek çıktılar içerir. İş akışı tanımları, promptlar ve ayrıştırıcı kodlar özel mülkiyettir; talep üzerine canlı inceleme (walkthrough) yapılabilir.

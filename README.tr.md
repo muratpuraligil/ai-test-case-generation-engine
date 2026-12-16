@@ -72,7 +72,7 @@ flowchart TB
 ---
 
 ## 📸 Çıktıdan Örnek Ekran Görüntüleri ve Tablo
-
+<img width="1552" height="867" alt="image" src="https://github.com/user-attachments/assets/a8df5636-04eb-478b-bfd7-e1ae256d7bce" />
 <img width="1832" height="800" alt="Dify Studio iş akışı önizlemesi ve AC, BR, NFR referanslarıyla üretilmiş TC-TEST-123-15 negatif BDD test senaryosu kartı" src="https://github.com/user-attachments/assets/87d86b25-2ec0-4eac-bf96-8a0440e4d562" />
 
 *Şekil 1: Dify Studio akış önizlemesi (Task Key İndeksleyici, AI/LLM Otomatik Dil Algılama, hata/yedek dallı AI/LLM Üretici) ve `AC-09`, `BR-10`, `NFR-03` referanslarıyla eşleştirilmiş negatif BDD senaryo kartı.*
